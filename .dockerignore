@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.local
+.vscode/
+.idea/
+*.md
+logs/
+backups/
+.DS_Store
+__pycache__/
+*.pyc

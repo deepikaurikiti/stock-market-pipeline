@@ -1,0 +1,38 @@
+# Environment
+.env.local
+.env.backup
+
+# Logs
+airflow/logs/*
+!airflow/logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Database
+*.db
+*.sqlite3
+
+# Backups
+backups/*.sql
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Docker
+.docker/
